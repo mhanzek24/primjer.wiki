@@ -1,3 +1,3 @@
-#Opis korištenja
-#Funkcionalni zahtjevi
-#Nefunkcionalni zahtjevi
+# Opis korištenja
+# Funkcionalni zahtjevi
+# #Nefunkcionalni zahtjevi
