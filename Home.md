@@ -1,1 +1,3 @@
-Welcome to the primjer wiki!
+#Opis korištenja
+#Funkcionalni zahtjevi
+#Nefunkcionalni zahtjevi
